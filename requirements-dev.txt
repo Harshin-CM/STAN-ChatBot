@@ -1,0 +1,22 @@
+# Development dependencies
+-r requirements.txt
+
+# Testing
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+
+# Code formatting and linting
+black==23.9.1
+flake8==6.1.0
+isort==5.12.0
+
+# Development server
+python-dotenv==1.0.0
+
+# Debugging
+ipdb==0.13.13
+
+# Type checking
+mypy==1.5.1
+types-requests==2.31.0.1
+typing-extensions==4.7.1
